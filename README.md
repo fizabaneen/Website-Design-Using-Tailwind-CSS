@@ -1,5 +1,20 @@
 # FB Cosmetic 
 
+## Project overview
+
+### Problem
+
+A cosmetics storefront needs clear category navigation across screen sizes.
+
+### Architecture
+
+HTML and CSS with Tailwind CSS provide responsive layouts, native product filters and mobile navigation.
+
+### Impact
+
+Demonstrates a responsive storefront with browsable cosmetics categories.
+
+
 بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
 
 رَبِّ زِدْنِي عِلْمًا 
@@ -17,6 +32,6 @@ Open `index.html` in a browser. Tailwind CSS loads from its CDN, so an internet 
 Designed and developed by **Fiza Baneen**.
 
 - Website: [fizabaneen.com](https://www.fizabaneen.com)
-- LinkedIn: [Fiza Baneen](https://linkedin.com/fizabaneen)
+- LinkedIn: [Fiza Baneen](https://www.linkedin.com/in/fizabaneen/)
 
 Prices shown are indicative PKR ranges; confirm current product pricing and availability through the contact form.
